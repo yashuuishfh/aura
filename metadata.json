@@ -1,0 +1,6 @@
+{
+  "name": "AURA - Culinary Experience",
+  "description": "An immersive, Awwwards-inspired luxury dining experience with interactive 3D dish showcases, revolving food carousel hero, chef storytelling, and reservation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
